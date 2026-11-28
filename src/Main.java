@@ -117,6 +117,30 @@ public class Main {
                 }
                 double teamRating = (double) totalRating / lineup.size();
                 System.out.printf("Team rating: %.1f%n", teamRating);
+
+                // Opponents use fictional ratings from 45 to 80.
+                // Equal ratings give a 50% chance; each rating point adds 2%.
+                int wins = 0;
+                int losses = 0;
+                for (int game = 1; game <= 32; game++) {
+                    int opponentRating = 45 + random.nextInt(36);
+                    double winChance = 0.5 + (teamRating - opponentRating) * 0.02;
+                    winChance = Math.max(0.05, Math.min(0.95, winChance));
+
+                    if (random.nextDouble() < winChance) {
+                        wins++;
+                        System.out.println("Game " + game + ": Win (opponent rating "
+                                + opponentRating + ")");
+                    } else {
+                        losses++;
+                        System.out.println("Game " + game + ": Loss (opponent rating "
+                                + opponentRating + ")");
+                    }
+                }
+                System.out.println("Final record: " + wins + "-" + losses);
+                if (wins == 32) {
+                    System.out.println("Undefeated! You went 32-0!");
+                }
             }
         } catch (FileNotFoundException e) {
             System.out.println("Could not find data/players.csv. Run from the project folder.");
