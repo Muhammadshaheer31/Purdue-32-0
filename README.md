@@ -1,7 +1,16 @@
 # Purdue-32-0
 
-## Project Goal
 A Java terminal game where you build a Purdue basketball lineup from different seasons and try to go 32-0. Spin a random season, draft a player for an open position, and simulate a season using your team's rating.
+
+## The Problem
+Purdue fans can debate which players from different seasons would make the best lineup, but comparing them across years is subjective. This project turns that idea into a small drafting game: build a five-position team from five Purdue seasons and see how it performs in a simplified 32-game simulation. It is a game, not a prediction of real basketball results.
+
+## How It Works
+The program reads the player CSV once. For each draft, it creates an empty lineup and a fresh list of available seasons and positions. Each spin picks an unused season and shows players who fit an open position. After five picks, it averages the lineup's ratings, simulates 32 games, and prints the final record. The replay prompt starts a fresh draft or exits.
+
+![Original project system diagram](system_diagram.png)
+
+The image is the original planning diagram. Its mode selection, head-to-head path, and saving to `records.txt` describe planned features that are not implemented. The current version follows the single-player draft, rating, simulation, and replay flow described above. The diagram still needs to be revised to match the final implementation.
 
 ## MVP
 - Load 48 player-season entries from a CSV covering 2019-20 through 2023-24.
@@ -35,10 +44,33 @@ If `javac` is not recognized, check that a JDK is installed and its `bin` folder
 2. Enter a player's number and press Enter.
 3. Repeat until all five positions are filled. Each season is used once per draft.
 4. Read your completed lineup, average rating, game results, and final record.
-
 5. At `Play again? (y/n):`, enter `y` for a fresh draft or `n` to quit. Uppercase letters work too.
 
 Each replay resets the lineup, available seasons, open positions, and record. Results vary because spins and games are random.
+
+## Example Input and Output
+In one actual run, the inputs were `1`, `1`, `1`, `1`, `1`, then `n`, each on its own line. The numbered options change depending on the spun season and positions already filled.
+
+Output excerpt from that run (the roster menus and most game results are omitted):
+
+```text
+Your completed lineup:
+2020-21 Trevion Williams C 84
+2019-20 Eric Hunter Jr. PG 69
+2021-22 Jaden Ivey SG 85
+2022-23 Mason Gillis PF 60
+2023-24 Myles Colvin SF 48
+Team rating: 69.2
+Game 1: Loss (opponent rating 75)
+Game 2: Loss (opponent rating 58)
+Game 3: Win (opponent rating 72)
+...
+Game 32: Win (opponent rating 73)
+Final record: 16-16
+Play again? (y/n): Thanks for playing!
+```
+
+The input `n` ended this run. Entering `y` instead would start another draft. Spins and game results are random, so the same inputs can produce a different lineup and record.
 
 ## Ratings and Simulation
 Player ratings use season statistics and a custom game formula. The full formula, sources, and limitations are in [Player Rating Formula](docs/PLAYER_RATING_FORMULA.md). The position labels are simplified game assignments.
