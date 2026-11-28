@@ -36,7 +36,9 @@ If `javac` is not recognized, check that a JDK is installed and its `bin` folder
 3. Repeat until all five positions are filled. Each season is used once per draft.
 4. Read your completed lineup, average rating, game results, and final record.
 
-Run the program again to start another draft. Results vary because spins and games are random.
+5. At `Play again? (y/n):`, enter `y` for a fresh draft or `n` to quit. Uppercase letters work too.
+
+Each replay resets the lineup, available seasons, open positions, and record. Results vary because spins and games are random.
 
 ## Ratings and Simulation
 Player ratings use season statistics and a custom game formula. The full formula, sources, and limitations are in [Player Rating Formula](docs/PLAYER_RATING_FORMULA.md). The position labels are simplified game assignments.
@@ -71,15 +73,16 @@ Limit the chance to 0.05 through 0.95. Equal ratings give a 50% win chance; each
 | `tests/` | Reserved for future test files |
 
 ## Checks Completed
-The current implementation compiled successfully with Java 21. Checks during development covered roster filtering, valid and invalid player input, completing five distinct positions from five distinct seasons, calculating the average rating, and producing exactly 32 game results with matching win/loss totals. These checks were run separately; `tests/` does not currently contain an automated test suite.
+The current implementation compiled successfully with Java 21. Checks during development covered roster filtering, valid and invalid player input, completing five distinct positions from five distinct seasons, calculating the average rating, and producing exactly 32 game results with matching win/loss totals. Replay checks also covered two consecutive games, fresh seasons and positions, uppercase answers, invalid and blank answers, quitting, and end of input. These checks were run separately; `tests/` does not currently contain an automated test suite.
 
-## Future Plans
-- Play again without restarting the program.
-- Save and display the best record.
-- Add more seasons and players.
-- Head-to-head drafting and matchups.
-- Real Big Ten opponents with their own ratings.
-- March Madness bracket mode.
-- Web version with a leaderboard.
+## Roadmap
+- [x] Complete the MVP: draft five positions, calculate a team rating, and simulate 32 games.
+- [x] Schedule feature: play again without restarting the program.
+- [ ] Save and display the best record.
+- [ ] Add more seasons and players.
+- [ ] Head-to-head drafting and matchups.
+- [ ] Real Big Ten opponents with their own ratings.
+- [ ] March Madness bracket mode.
+- [ ] Web version with a leaderboard.
 
 The current version is a single-player terminal game. It does not save records or support head-to-head play yet.
