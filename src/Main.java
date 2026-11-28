@@ -50,6 +50,7 @@ public class Main {
                     continue;
                 }
 
+                // Keep empty fields so a missing value does not shift the other columns.
                 String[] parts = line.split(",", -1);
                 if (parts.length != 4) {
                     System.out.println("Invalid player row: " + line);
@@ -70,7 +71,7 @@ public class Main {
 
     public static ArrayList<Player> draftTeam(ArrayList<Player> players,
             Scanner input, Random random) {
-        // Rebuild these lists so one draft cannot use up the next draft's choices.
+        // Start fresh here so playing again brings back all the seasons and positions.
         ArrayList<String> seasons = new ArrayList<String>();
         for (Player player : players) {
             if (!seasons.contains(player.getSeason())) {
@@ -95,6 +96,7 @@ public class Main {
             int seasonIndex = random.nextInt(availableSeasons.size());
             String selectedSeason = availableSeasons.remove(seasonIndex);
             ArrayList<Player> roster = new ArrayList<Player>();
+            // Only offer players who fit a position the team still needs.
             for (Player player : players) {
                 if (player.getSeason().equals(selectedSeason)
                         && openPositions.contains(player.getPosition())) {
@@ -143,18 +145,19 @@ public class Main {
         for (Player player : lineup) {
             totalRating += player.getRating();
         }
+        // Use a double so the average does not lose its decimal part.
         double teamRating = (double) totalRating / lineup.size();
         return teamRating;
     }
 
     public static void simulateSeason(double teamRating, Random random) {
-        // Fictional opponents keep the game playable without fetching real team data.
+        // Use made-up opponent ratings so the game does not need more team data.
         int wins = 0;
         int losses = 0;
         for (int game = 1; game <= 32; game++) {
             int opponentRating = 45 + random.nextInt(36);
             double winChance = 0.5 + (teamRating - opponentRating) * 0.02;
-            // Keep upsets possible even when ratings are far apart.
+            // Even a much better team should still have a chance to lose.
             winChance = Math.max(0.05, Math.min(0.95, winChance));
 
             if (random.nextDouble() < winChance) {
