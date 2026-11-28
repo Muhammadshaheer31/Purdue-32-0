@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="MKfJCxEfmtPGyC620pyQ">
+    <mxGraphModel dx="1766" dy="1940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" parent="1" style="ellipse;fillColor=none;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Start" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Load players.csv" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Reset lineup, available seasons, and open positions" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Spin an unused Purdue season" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Show players for open positions" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Pick a player for an open position" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Add player and use up that season" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rhombus;fillColor=none;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="All 5 positions filled?" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Calculate average team rating" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Simulate 32-game season" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="1" style="fillColor=#F5F5F5;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Display final record" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rhombus;fillColor=none;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="Play again?" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="ellipse;fillColor=none;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#555555;" value="End" vertex="1">
+          <mxGeometry height="65" width="300" x="300" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="n0" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n1" value="program runs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n2" value="list of players">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n3" value="new draft">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n4" value="season roster">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n5" value="roster options">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n6" value="chosen player">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n9" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n9" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n10" value="team rating">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n10" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n11" value="results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n11" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n13" value="season record">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="1370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="n13" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="n14" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loop0" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="n3" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="852" />
+              <mxPoint x="220" y="412" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loop2" edge="1" parent="1" source="n13" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="n2" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="1512" />
+              <mxPoint x="120" y="302" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
