@@ -21,7 +21,11 @@ The image is the original planning diagram. Its mode selection, head-to-head pat
 - Reject non-numeric and out-of-range player choices.
 
 ## How to Run
-Install a Java Development Kit (JDK), which includes both `javac` and `java`. The code has been compiled and tested with Java 21. No external libraries are required.
+Install a Java Development Kit (JDK), which includes both `javac` and `java`. The code has been compiled 
+
+## Demo
+
+[Watch the Purdue 32-0 walkthrough](https://youtu.be/ef8OBvRpdiA)and tested with Java 21. No external libraries are required.
 
 Download and extract the repository, or clone it:
 
