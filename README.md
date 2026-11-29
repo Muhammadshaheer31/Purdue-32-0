@@ -2,6 +2,10 @@
 
 A Java terminal game where you build a Purdue basketball lineup from different seasons and try to go 32-0. Spin a random season, draft a player for an open position, and simulate a season using your team's rating.
 
+## Demo
+
+[Watch the Purdue 32-0 walkthrough](https://youtu.be/ef8OBvRpdiA)
+
 ## The Problem
 Purdue fans can debate which players from different seasons would make the best lineup, but comparing them across years is subjective. This project turns that idea into a small drafting game: build a five-position team from five Purdue seasons and see how it performs in a simplified 32-game simulation. It is a game, not a prediction of real basketball results.
 
@@ -21,11 +25,7 @@ The image is the original planning diagram. Its mode selection, head-to-head pat
 - Reject non-numeric and out-of-range player choices.
 
 ## How to Run
-Install a Java Development Kit (JDK), which includes both `javac` and `java`. The code has been compiled 
-
-## Demo
-
-[Watch the Purdue 32-0 walkthrough](https://youtu.be/ef8OBvRpdiA)and tested with Java 21. No external libraries are required.
+Install a Java Development Kit (JDK), which includes both `javac` and `java`. The code has been compiled and tested with Java 21. No external libraries are required.
 
 Download and extract the repository, or clone it:
 
